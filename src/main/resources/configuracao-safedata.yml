@@ -1,0 +1,10 @@
+safedata:
+  limiar_confianca: 0.70
+  tipos_pii_ativos:
+    - CPF
+    - EMAIL
+    - TELEFONE
+  estrategias_padrao:
+    CPF: MASCARAR
+    EMAIL: REMOVER
+    TELEFONE: SUBSTITUIR
