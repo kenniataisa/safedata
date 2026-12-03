@@ -1,6 +1,6 @@
 # SafeData
 
-Biblioteca em Java para projetado para identificar e sanitizar informações pessoais identificáveis em textos brutos. O objetivo principal do projeto é oferecer um ativo modular e extensível, que qualquer aplicação da empresa possa importar e utilizar sem complicações de
+Biblioteca em Java projetado para identificar e sanitizar informações pessoais identificáveis em textos brutos. O objetivo principal do projeto é oferecer um ativo modular e extensível, que qualquer aplicação da empresa possa importar e utilizar sem complicações de
 infraestrutura.
 
 ## Requisitos
